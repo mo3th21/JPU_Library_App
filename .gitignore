@@ -1,0 +1,9 @@
+﻿build/
+.dart_tool/
+android/app/build/
+ios/Pods/
+.idea/
+.vscode/
+*.jks
+*.keystore
+key.properties

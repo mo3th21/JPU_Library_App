@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "419522689051",
+    "project_id": "flutterflowapp-3bad9",
+    "storage_bucket": "flutterflowapp-3bad9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:419522689051:android:535e026ddd031e5af6e0be",
+        "android_client_info": {
+          "package_name": "com.jpulibrary.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDczGjinuthcUg2jfHXNQJUL_U0ubxDMOE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
